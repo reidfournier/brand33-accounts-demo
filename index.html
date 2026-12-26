@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accounts desk | Brand33 sample</title>
+<meta name="description" content="Sample accounts desk for Brand33. Quarterly competitor watch, a client note, and a brief for creative. Sample data only.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbfaf8; --bg-top:#ffffff; --bg-bot:#e8e6e0;
+  --shell:rgba(20,20,20,.055); --hairline:rgba(20,20,20,.11);
+  --card:#ffffff; --ink:#141414; --ink-2:#45443f; --ink-3:#7d7a73;
+  --accent:#1f3864; --accent-soft:#e7edf6;
+  --sample:#8a5a12; --sample-soft:#f6efe3;
+  --head:"Plus Jakarta Sans",system-ui,sans-serif;
+  --body:"DM Sans",system-ui,sans-serif;
+  --spring:cubic-bezier(0.32,0.72,0,1);
+  --shadow-soft:0 1px 2px rgba(20,20,20,.03),0 12px 40px -12px rgba(20,20,20,.10);
+  --shadow-float:0 2px 6px rgba(20,20,20,.05),0 24px 60px -20px rgba(20,20,20,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,var(--bg-top) 0%,var(--bg-bot) 100%) fixed;color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.banner{background:var(--sample-soft);color:var(--sample);font-size:13.5px;padding:10px 20px;text-align:center;border-bottom:1px solid #ead9bc}
+.island-wrap{position:sticky;top:0;z-index:40;display:flex;justify-content:center;padding:16px 14px 6px;pointer-events:none}
+.island{pointer-events:auto;display:flex;align-items:center;gap:6px;max-width:100%;overflow-x:auto;scrollbar-width:none;
+  background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(22px) saturate(1.3);
+  border:1px solid var(--hairline);border-radius:999px;padding:8px 10px;box-shadow:var(--shadow-float)}
+.island::-webkit-scrollbar{display:none}
+.mark{font-family:var(--head);font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--ink-2);padding:0 10px;white-space:nowrap}
+.mark b{color:var(--accent)}
+.tab{font-family:var(--head);font-weight:700;font-size:13px;color:var(--ink-2);background:transparent;border:0;border-radius:999px;
+  padding:9px 14px;cursor:pointer;white-space:nowrap}
+.tab:hover{color:var(--ink);background:var(--shell)}
+.tab.on{background:var(--ink);color:var(--bg)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{padding:56px 0 20px}
+h1{font-family:var(--head);font-weight:800;font-size:clamp(32px,5vw,52px);line-height:1.05;letter-spacing:-0.025em;margin:16px 0 0;max-width:18ch}
+h1 .dim{color:var(--ink-3)}
+.byline{margin:18px 0 0;font-size:16px;color:var(--ink-2);max-width:68ch}
+.byline b{color:var(--ink);font-weight:600}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;padding:28px 0 8px}
+.shellbox{background:var(--shell);border:1px solid var(--hairline);border-radius:26px;padding:7px}
+.corebox{background:var(--card);border-radius:19px;box-shadow:var(--shadow-soft);height:100%;padding:22px 24px}
+.metric .k{font-family:var(--head);font-weight:800;font-size:clamp(28px,3vw,40px);line-height:1;letter-spacing:-0.02em}
+.metric .lbl{margin-top:10px;font-size:13.5px;color:var(--ink-2);line-height:1.45}
+.b1,.b2,.b3,.b4{grid-column:span 3}
+@media(max-width:860px){.bento > *{grid-column:span 12}}
+section.module{display:none;padding:18px 0 0}
+section.module.on{display:block}
+.panel{margin-bottom:18px}
+.panel .corebox{padding:28px 30px}
+h2{font-family:var(--head);font-weight:800;font-size:24px;letter-spacing:-0.015em;margin:0 0 6px}
+h3{font-family:var(--head);font-weight:700;font-size:16px;margin:0 0 8px}
+.sub{color:var(--ink-2);font-size:14.5px;margin:0 0 18px;max-width:72ch}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-family:var(--head);font-weight:700;font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);border-bottom:1px solid var(--hairline);padding:10px 12px}
+td{border-bottom:1px solid var(--hairline);padding:12px;vertical-align:top}
+tr:last-child td{border-bottom:none}
+.pill{display:inline-block;font-family:var(--head);font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--sample);background:var(--sample-soft);border-radius:999px;padding:3px 8px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.shots{grid-template-columns:1fr}}
+.shot{border:1px dashed var(--hairline);border-radius:16px;padding:16px;background:#f7f5f1;min-height:180px}
+.shot .who{font-family:var(--head);font-weight:700;font-size:13px}
+.shot .frame{margin-top:12px;height:110px;border-radius:12px;background:linear-gradient(135deg,#e7edf6,#f3efe6);display:flex;align-items:center;justify-content:center;color:var(--ink-3);font-size:13px;text-align:center;padding:12px}
+.note,.brief{white-space:pre-wrap;background:#f7f5f1;border-radius:16px;padding:18px 20px;font-size:14.5px;color:var(--ink);line-height:1.55}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+button.act{font-family:var(--head);font-weight:700;font-size:13px;border:0;border-radius:999px;padding:10px 16px;cursor:pointer;background:var(--ink);color:var(--bg)}
+button.act.ghost{background:transparent;color:var(--ink);border:1px solid var(--hairline)}
+.rec{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--hairline)}
+.rec:last-child{border-bottom:none}
+.rec .no{font-family:var(--head);font-weight:800;font-size:13px;color:var(--accent);flex:none;width:34px;height:34px;border-radius:999px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center}
+.rec h4{margin:1px 0 3px;font-family:var(--head);font-weight:700;font-size:15px}
+.rec p{margin:0;font-size:14px;color:var(--ink-2)}
+footer{margin:48px 0 0;padding:24px 0 48px;border-top:1px solid var(--hairline);font-size:12.5px;color:var(--ink-3);line-height:1.7}
+#status{min-height:1.2em;font-size:13px;color:var(--accent);margin-top:8px}
+@media(max-width:768px){
+  .hero{padding:36px 0 16px}
+  .panel .corebox{padding:20px 16px}
+  .island .mark{display:none}
+  .island{flex-wrap:wrap;justify-content:center;border-radius:22px}
+  table{min-width:640px;font-size:13px}
+}
+</style>
+</head>
+<body>
+<div class="banner">Sample demo for a Brand33 conversation. Every competitor row, screenshot, and client line on this page is marked Sample. Nothing here is a live Gallagher result. Nothing sends.</div>
+
+<div class="island-wrap">
+  <nav class="island" aria-label="Accounts desk">
+    <span class="mark">ACCOUNTS<b>/</b>DESK</span>
+    <button class="tab on" data-m="watch" type="button">Quarter watch</button>
+    <button class="tab" data-m="changes" type="button">Changes</button>
+    <button class="tab" data-m="note" type="button">Client note</button>
+    <button class="tab" data-m="brief" type="button">Creative brief</button>
+    <button class="tab" data-m="human" type="button">Stays human</button>
+  </nav>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <h1>The quarterly pack, written before anyone books the call. <span class="dim">Creative still makes the work.</span></h1>
+    <p class="byline">This sample walks one Gallagher quarter the way accounts already works it: skim public competitor marketing, catch a logo or post change, turn the status call into a note, and hand creative a brief. <b>Gallagher</b> is the client already on file from the Brand33 internship. The competitor names below are placeholders so the desk can be shown without inventing a real marketing change.</p>
+  </header>
+
+  <div class="bento">
+    <div class="shellbox b1"><div class="corebox metric">
+      <div class="k">4</div>
+      <div class="lbl">Sample competitors on the watch list. A live run would use the names accounts already tracks.</div>
+    </div></div>
+    <div class="shellbox b2"><div class="corebox metric">
+      <div class="k">2</div>
+      <div class="lbl">Sample changes flagged this quarter: one post, one logo treatment. Both are placeholders.</div>
+    </div></div>
+    <div class="shellbox b3"><div class="corebox metric">
+      <div class="k">1</div>
+      <div class="lbl">Draft client note in place of a status call. It stays a draft until someone says send.</div>
+    </div></div>
+    <div class="shellbox b4"><div class="corebox metric">
+      <div class="k">1</div>
+      <div class="lbl">Brief for creative. The desk writes the ask. Creative decides the work.</div>
+    </div></div>
+  </div>
+
+  <section class="module on" id="m-watch">
+    <div class="panel shellbox"><div class="corebox">
+      <h2>Quarter watch</h2>
+      <p class="sub">Accounts already does this by hand: open the public pages, note what moved, keep the screenshot. This table is the same pass, with every row labeled Sample.</p>
+      <div class="table-wrap">
+      <table>
+        <thead><tr><th>Competitor</th><th>Public surface</th><th>What the sample pass saw</th><th>Flag</th></tr></thead>
+        <tbody>
+          <tr><td>Sample competitor A</td><td>LinkedIn company page</td><td>Sample post about a new service line. No live URL is attached.</td><td><span class="pill">Sample change</span></td></tr>
+          <tr><td>Sample competitor B</td><td>Brand site header</td><td>Sample logo lockup looks tighter than the prior quarter frame.</td><td><span class="pill">Sample change</span></td></tr>
+          <tr><td>Sample competitor C</td><td>LinkedIn company page</td><td>Sample posts match the prior quarter. No new campaign line.</td><td>No change</td></tr>
+          <tr><td>Sample competitor D</td><td>Careers and brand pages</td><td>Sample hiring posts only. No brand update in this pass.</td><td>No change</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="module" id="m-changes">
+    <div class="panel shellbox"><div class="corebox">
+      <h2>What changed</h2>
+      <p class="sub">The screenshot is the proof accounts already brings to the quarterly. These frames are empty on purpose. A live run would drop in a capture of a public page, dated, with the source named.</p>
+      <div class="shots">
+        <article class="shot">
+          <div class="who">Sample competitor A <span class="pill">Sample</span></div>
+          <p class="sub" style="margin:8px 0 0">Sample note: a new public post leads with a service line Gallagher has not answered in this sample quarter.</p>
+          <div class="frame">Sample frame. Not a live LinkedIn capture.</div>
+        </article>
+        <article class="shot">
+          <div class="who">Sample competitor B <span class="pill">Sample</span></div>
+          <p class="sub" style="margin:8px 0 0">Sample note: the header logo treatment changed. The prior frame is the comparison, not a claim about Gallagher.</p>
+          <div class="frame">Sample frame. Not a live site capture.</div>
+        </article>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="module" id="m-note">
+    <div class="panel shellbox"><div class="corebox">
+      <h2>Client note, in place of the status call</h2>
+      <p class="sub">A routine quarterly check-in can be this note. A relationship conversation stays a call. This draft is not addressed to a real person, and the page cannot send it.</p>
+      <div class="note" id="client-note">Subject: Gallagher quarterly, sample draft
+
+Hi,
+
+Here is the sample quarterly read. Two sample competitors moved in public this quarter. One posted a new service line. One changed a logo treatment. The other two sample names did not change.
+
+I attached the sample frames. If you want a call on either change, say so and we will set it. If the note covers it, creative can take the brief from here.
+
+This is a sample. It is not a live Gallagher update.
+
+Reid</div>
+      <div class="actions">
+        <button class="act" type="button" id="copy-note">Copy draft</button>
+        <button class="act ghost" type="button" disabled>Send is off</button>
+      </div>
+      <div id="status" role="status"></div>
+    </div></div>
+  </section>
+
+  <section class="module" id="m-brief">
+    <div class="panel shellbox"><div class="corebox">
+      <h2>Brief for creative</h2>
+      <p class="sub">Accounts puts the quarter in one place. Creative keeps the judgment. This brief uses sample changes only.</p>
+      <div class="brief" id="creative-brief">Client: Gallagher Insurance
+Quarter: sample
+Source: public competitor pages, sample pass
+
+What moved
+1. Sample competitor A posted a new service line.
+2. Sample competitor B changed a logo treatment.
+
+What did not move
+Sample competitors C and D. No brand change in this sample pass.
+
+Ask for creative
+Look at the two sample frames. Say whether Gallagher needs a response in the next piece of work, or whether the current line still holds. Do not treat this brief as a finished campaign.
+
+What this brief does not do
+It does not invent a Gallagher result, a client metric, or a CEO name. It does not replace the creative team.</div>
+      <div class="actions">
+        <button class="act" type="button" id="copy-brief">Copy brief</button>
+      </div>
+      <div id="brief-status" role="status"></div>
+    </div></div>
+  </section>
+
+  <section class="module" id="m-human">
+    <div class="panel shellbox"><div class="corebox">
+      <h2>What the desk does, and what stays with people</h2>
+      <p class="sub">Show one client quarter first. Creative work and the relationship stay human.</p>
+      <div class="rec"><div class="no">01</div><div><h4>The desk can carry the quarterly pack</h4><p>Public competitor pages, screenshots of a marketing change, the status note, and the brief. That is the accounts work this desk is built to carry.</p></div></div>
+      <div class="rec"><div class="no">02</div><div><h4>Creative stays with the creative team</h4><p>The brief asks a question. It does not design the ad, write the campaign, or approve the work.</p></div></div>
+      <div class="rec"><div class="no">03</div><div><h4>A real client conversation stays a call</h4><p>The note replaces a status readout. It does not replace a relationship call, a hard question, or a meeting the client asked for.</p></div></div>
+      <div class="rec"><div class="no">04</div><div><h4>Nothing leaves this page</h4><p>Copy puts the draft on the clipboard. Send stays off. No note goes to Gallagher, Brand33, or the CEO from this demo.</p></div></div>
+    </div></div>
+  </section>
+
+  <footer>
+    Sample accounts desk, built to show one quarter. Gallagher is named because that client is already on file from the Brand33 internship. Competitor names, posts, logo changes, and the client note are sample. Brand33 did not commission this page. Nothing on it sends.
+  </footer>
+</div>
+
+<script>
+(function(){
+  var tabs = document.querySelectorAll('.tab');
+  tabs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tabs.forEach(function(x){ x.classList.toggle('on', x === btn); });
+      document.querySelectorAll('section.module').forEach(function(m){
+        m.classList.toggle('on', m.id === 'm-' + btn.dataset.m);
+      });
+    });
+  });
+  function copyText(id, label, statusId){
+    var text = document.getElementById(id).textContent;
+    var status = document.getElementById(statusId);
+    if (!navigator.clipboard) {
+      status.textContent = 'Copy is not available in this browser. The draft is still on the page.';
+      return;
+    }
+    navigator.clipboard.writeText(text).then(function(){
+      status.textContent = label + ' copied. Nothing was sent.';
+    }).catch(function(){
+      status.textContent = 'Copy did not go through. The draft is still on the page.';
+    });
+  }
+  document.getElementById('copy-note').addEventListener('click', function(){ copyText('client-note', 'Client note', 'status'); });
+  document.getElementById('copy-brief').addEventListener('click', function(){ copyText('creative-brief', 'Creative brief', 'brief-status'); });
+})();
+</script>
+</body>
+</html>
